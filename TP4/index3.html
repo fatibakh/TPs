@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let age = 8;
+        let age1 = 20;
+        let age2 = 22;
+        let v1 = "variable1";
+        let v2 = "variable2";
+        let v3 = "variable3";
+        let v4 = "variable4";
+        let caractere = "Lydia as " + age + " ans";
+
+
+
+        function test(texte){
+            return  document.write(texte);
+        }
+
+        function tableau(valeur1, valeur2, valeur3, valeur4){
+            document.write("<table border='1' cellspacing= '0' cellpadding= '5'>");
+            document.write("<tr><th>"+valeur1+"</th><th>"+valeur2+"</th>");
+            document.write("<tr><th>"+valeur3+"</th><th>"+valeur4+"</th>");
+        }
+        test(caractere);
+        tableau(v1,v2,v3,v4);
+    </script>
+    
+</body>
+</html>
